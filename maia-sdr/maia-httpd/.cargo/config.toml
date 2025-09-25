@@ -1,0 +1,8 @@
+[target.armv7-unknown-linux-gnueabihf]
+linker = "arm-linux-gnueabihf-gcc"
+ar = "arm-linux-gnueabihf-ar"
+
+rustflags = [
+  "-C", "target-feature=+v7,+neon,+vfp2,+vfp3",
+  "-C", "target-cpu=cortex-a9"
+  ]

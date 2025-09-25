@@ -1,0 +1,128 @@
+/*
+
+Xilinx Vivado v2021.1 (64-bit) [Major: 2021, Minor: 1]
+SW Build: 3247384 on Thu Jun 10 19:36:07 MDT 2021
+IP Build: 3246043 on Fri Jun 11 00:30:35 MDT 2021
+
+Process ID (PID): 210572
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Wed Sep 03 15:08:17 ICT 2025
+Time zone: 	Indochina Time (Asia/Ho_Chi_Minh)
+
+OS: Ubuntu
+OS Version: 5.15.0-139-generic
+OS Architecture: amd64
+Available processors (cores): 8
+
+Display: 0
+Screen size: 1920x1080
+Screen resolution (DPI): 100
+Available screens: 2
+Default font: family=Dialog,name=Dialog,style=plain,size=12
+Scale size: 12
+
+Java version: 	11.0.2 64-bit
+Java home: 	/home/chukhoi/Xilinx/Vivado/2021.1/tps/lnx64/jre11.0.2
+Java executable: 	/home/chukhoi/Xilinx/Vivado/2021.1/tps/lnx64/jre11.0.2/bin/java
+Java initial memory (-Xms): 	256 MB
+Java maximum memory (-Xmx):	 3 GB
+
+
+User name: 	chukhoi
+User home directory: /home/chukhoi
+User working directory: /home/chukhoi/test/antsdr-fw-patch/maia-sdr/maia-hdl/ip/maia-sdr
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /home/chukhoi/Xilinx/Vivado
+HDI_APPROOT: /home/chukhoi/Xilinx/Vivado/2021.1
+RDI_DATADIR: /home/chukhoi/Xilinx/Vivado/2021.1/data
+RDI_BINDIR: /home/chukhoi/Xilinx/Vivado/2021.1/bin
+
+Vivado preferences file: /home/chukhoi/.Xilinx/Vivado/2021.1/vivado.xml
+Vivado preferences directory: /home/chukhoi/.Xilinx/Vivado/2021.1/
+Vivado layouts directory: /home/chukhoi/.Xilinx/Vivado/2021.1/data/layouts
+PlanAhead jar file: 	/home/chukhoi/Xilinx/Vivado/2021.1/lib/classes/planAhead.jar
+Vivado log file: 	/home/chukhoi/test/antsdr-fw-patch/maia-sdr/maia-hdl/ip/maia-sdr/vivado.log
+Vivado journal file: 	/home/chukhoi/test/antsdr-fw-patch/maia-sdr/maia-hdl/ip/maia-sdr/vivado.jou
+Engine tmp dir: 	./.Xil/Vivado-210572-chukhoi-IdeaPad-L340-15IRH-Gaming
+
+Xilinx Environment Variables
+----------------------------
+VIVADO_SETTINGS: /home/chukhoi/Xilinx/Vivado/2021.1/settings64.sh
+XILINX: /home/chukhoi/Xilinx/Vivado/2021.1/ids_lite/ISE
+XILINX_DSP: /home/chukhoi/Xilinx/Vivado/2021.1/ids_lite/ISE
+XILINX_HLS: /home/chukhoi/Xilinx/Vitis_HLS/2021.1
+XILINX_PLANAHEAD: /home/chukhoi/Xilinx/Vivado/2021.1
+XILINX_SDK: /home/chukhoi/Xilinx/Vitis/2021.1
+XILINX_VITIS: /home/chukhoi/Xilinx/Vitis/2021.1
+XILINX_VIVADO: /home/chukhoi/Xilinx/Vivado/2021.1
+XILINX_VIVADO_HLS: /home/chukhoi/Xilinx/Vivado/2021.1
+
+
+GUI allocated memory:	256 MB
+GUI max memory:		3,072 MB
+Engine allocated memory: 1,653 MB
+
+Copyright 1986-2021 Xilinx, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+selectList(PAResourceQtoS.SyntheticaGettingStartedView_RECENT_PROJECTS, "/home/chukhoi/test/antsdr-fw-patch/maia-sdr/maia-hdl/ip/maia-sdr/maia_sdr.xpr", 0); // r
+// bz (cs):  Open Project : addNotify
+// Opening Vivado Project: /home/chukhoi/test/antsdr-fw-patch/maia-sdr/maia-hdl/ip/maia-sdr/maia_sdr.xpr. Version: Vivado v2021.1 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: FLOW_ADDED
+// Tcl Message: open_project /home/chukhoi/test/antsdr-fw-patch/maia-sdr/maia-hdl/ip/maia-sdr/maia_sdr.xpr 
+// HMemoryUtils.trashcanNow. Engine heap size: 1,664 MB. GUI used memory: 63 MB. Current time: 9/3/25, 3:08:18 PM ICT
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_NEW
+// Tcl Message: open_project /home/chukhoi/test/antsdr-fw-patch/maia-sdr/maia-hdl/ip/maia-sdr/maia_sdr.xpr 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 90 MB (+91935kb) [00:00:27]
+// [Engine Memory]: 1,706 MB (+1637493kb) [00:00:27]
+// [GUI Memory]: 112 MB (+18346kb) [00:00:28]
+// [GUI Memory]: 120 MB (+1920kb) [00:00:31]
+// WARNING: HEventQueue.dispatchEvent() is taking  8962 ms.
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/chukhoi/Xilinx/Vivado/2021.1/data/ip'. 
+// Tcl Message: INFO: [IP_Flow 19-3899] Cannot get the environment domain name variable for the component vendor name. Setting the vendor name to 'user.org'. 
+// Project name: maia_sdr; location: /home/chukhoi/test/antsdr-fw-patch/maia-sdr/maia-hdl/ip/maia-sdr; part: xc7z010iclg225-1L
+// [GUI Memory]: 139 MB (+14469kb) [00:00:35]
+// Tcl Message: open_project: Time (s): cpu = 00:01:00 ; elapsed = 00:00:15 . Memory (MB): peak = 7452.785 ; gain = 75.242 ; free physical = 2067 ; free virtual = 12362 
+// Elapsed time: 16 seconds
+dismissDialog("Open Project"); // bz
+// HMemoryUtils.trashcanNow. Engine heap size: 1,765 MB. GUI used memory: 80 MB. Current time: 9/3/25, 3:08:33 PM ICT
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// Tcl Message: update_compile_order -fileset sources_1 
+// [Engine Memory]: 1,792 MB (+723kb) [00:00:44]
+// Elapsed time: 13 seconds
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (maia_sdr.v)]", 1); // D
+// PAPropertyPanels.initPanels (maia_sdr.v) elapsed time: 0.2s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (maia_sdr.v), iqstream : top.iqstream (maia_sdr.v)]", 9, true, false, false, false, true, false); // D - Popup Trigger - Node
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // ak
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // ak
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // ak
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // ak

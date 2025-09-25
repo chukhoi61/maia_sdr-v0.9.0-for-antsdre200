@@ -1,0 +1,5 @@
+#!/bin/sh
+# Force network up
+ifconfig usb0 192.168.2.1 netmask 255.255.255.0 up
+/usr/sbin/dropbear -R
+echo "Network forced up" > /dev/console
