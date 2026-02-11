@@ -1,0 +1,9 @@
+{
+  "uuid": "9e920d2e-ff9b-43f5-bf6a-40309ea3f4a1",
+  "name": "Add Zigbee Protocol Decoder",
+  "description": "Implement Zigbee packet detection and decoding",
+  "state": "NOT_STARTED",
+  "subTasks": [],
+  "lastUpdated": 1766478687428,
+  "lastUpdatedBy": "USER"
+}

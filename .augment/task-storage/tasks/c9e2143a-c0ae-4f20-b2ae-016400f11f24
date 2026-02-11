@@ -1,0 +1,9 @@
+{
+  "uuid": "c9e2143a-c0ae-4f20-b2ae-016400f11f24",
+  "name": "Create Protocol Analyzer WebSocket",
+  "description": "WebSocket endpoint for protocol analysis results",
+  "state": "NOT_STARTED",
+  "subTasks": [],
+  "lastUpdated": 1766478687431,
+  "lastUpdatedBy": "USER"
+}

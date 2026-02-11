@@ -1,0 +1,9 @@
+{
+  "uuid": "5a7b9cea-b54e-4246-996f-f11560299baf",
+  "name": "Phase 4: Benchmark Framework",
+  "description": "Add performance profiling and metrics collection for DroneID pipeline",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1768272225867,
+  "lastUpdatedBy": "AGENT"
+}

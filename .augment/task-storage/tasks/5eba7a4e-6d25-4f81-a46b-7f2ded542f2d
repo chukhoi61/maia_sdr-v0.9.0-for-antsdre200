@@ -1,0 +1,9 @@
+{
+  "uuid": "5eba7a4e-6d25-4f81-a46b-7f2ded542f2d",
+  "name": "Implement AI Signal Tracker",
+  "description": "Create service to track signals over time with AI classification history",
+  "state": "IN_PROGRESS",
+  "subTasks": [],
+  "lastUpdated": 1766478687410,
+  "lastUpdatedBy": "AGENT"
+}

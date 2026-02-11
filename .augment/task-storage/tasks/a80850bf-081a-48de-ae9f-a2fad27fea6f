@@ -1,0 +1,9 @@
+{
+  "uuid": "a80850bf-081a-48de-ae9f-a2fad27fea6f",
+  "name": "Phase 1: CFAR Adaptive Threshold System",
+  "description": "Implement adaptive threshold detection with multiple modes (Fixed, Adaptive, CFAR-CA, CFAR-Hybrid) for better signal detection",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1768271647210,
+  "lastUpdatedBy": "AGENT"
+}

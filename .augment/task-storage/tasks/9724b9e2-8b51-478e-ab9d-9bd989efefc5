@@ -1,0 +1,9 @@
+{
+  "uuid": "9724b9e2-8b51-478e-ab9d-9bd989efefc5",
+  "name": "Task 6.2: Automatic Protocol Detection",
+  "description": "Add protocol identification layer on top of AI classifier",
+  "state": "NOT_STARTED",
+  "subTasks": [],
+  "lastUpdated": 1766478713488,
+  "lastUpdatedBy": "USER"
+}

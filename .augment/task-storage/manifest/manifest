@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "lastUpdated": 1768272635535,
+  "tasks": {
+    "5060a12f-48b7-4d8a-8d98-901e6169cb03": {
+      "uuid": "5060a12f-48b7-4d8a-8d98-901e6169cb03",
+      "name": "Current Task List",
+      "lastUpdated": 1766477883198,
+      "state": "NOT_STARTED"
+    },
+    "c9fd3477-de2c-45ba-914f-66a946a90c2f": {
+      "uuid": "c9fd3477-de2c-45ba-914f-66a946a90c2f",
+      "name": "Current Task List",
+      "lastUpdated": 1766477927333,
+      "state": "NOT_STARTED"
+    },
+    "c773cca0-3055-48dc-8146-87d997f8a11b": {
+      "uuid": "c773cca0-3055-48dc-8146-87d997f8a11b",
+      "name": "Current Task List",
+      "lastUpdated": 1766478055787,
+      "state": "NOT_STARTED"
+    },
+    "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8": {
+      "uuid": "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8",
+      "name": "Current Task List",
+      "lastUpdated": 1766478713491,
+      "state": "NOT_STARTED"
+    },
+    "5eba7a4e-6d25-4f81-a46b-7f2ded542f2d": {
+      "uuid": "5eba7a4e-6d25-4f81-a46b-7f2ded542f2d",
+      "name": "Implement AI Signal Tracker",
+      "lastUpdated": 1766478687410,
+      "state": "IN_PROGRESS",
+      "parentTask": "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8"
+    },
+    "1516c95e-4afb-4dc9-a7ee-073d9efd9667": {
+      "uuid": "1516c95e-4afb-4dc9-a7ee-073d9efd9667",
+      "name": "Add LoRa Protocol Decoder",
+      "lastUpdated": 1766478687426,
+      "state": "NOT_STARTED",
+      "parentTask": "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8"
+    },
+    "9e920d2e-ff9b-43f5-bf6a-40309ea3f4a1": {
+      "uuid": "9e920d2e-ff9b-43f5-bf6a-40309ea3f4a1",
+      "name": "Add Zigbee Protocol Decoder",
+      "lastUpdated": 1766478687428,
+      "state": "NOT_STARTED",
+      "parentTask": "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8"
+    },
+    "c9e2143a-c0ae-4f20-b2ae-016400f11f24": {
+      "uuid": "c9e2143a-c0ae-4f20-b2ae-016400f11f24",
+      "name": "Create Protocol Analyzer WebSocket",
+      "lastUpdated": 1766478687431,
+      "state": "NOT_STARTED",
+      "parentTask": "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8"
+    },
+    "47824a8d-290d-4527-8d9d-05aba72f57c0": {
+      "uuid": "47824a8d-290d-4527-8d9d-05aba72f57c0",
+      "name": "Update Frontend UI",
+      "lastUpdated": 1766478687432,
+      "state": "NOT_STARTED",
+      "parentTask": "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8"
+    },
+    "f8b20765-3f9f-47a4-8d0b-f9bf93860b25": {
+      "uuid": "f8b20765-3f9f-47a4-8d0b-f9bf93860b25",
+      "name": "Task 5: Frontend Enhancement",
+      "lastUpdated": 1766478990315,
+      "state": "COMPLETE",
+      "parentTask": "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8"
+    },
+    "2bbf5f27-6aaf-4564-83da-3d3ba9776e61": {
+      "uuid": "2bbf5f27-6aaf-4564-83da-3d3ba9776e61",
+      "name": "Task 5.1: Constellation Diagram (WebGL)",
+      "lastUpdated": 1766478806484,
+      "state": "COMPLETE",
+      "parentTask": "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8"
+    },
+    "0117069d-b128-424a-a6c7-c1d50c4613ef": {
+      "uuid": "0117069d-b128-424a-a6c7-c1d50c4613ef",
+      "name": "Task 5.2: Enhanced Colormap System",
+      "lastUpdated": 1766478921834,
+      "state": "COMPLETE",
+      "parentTask": "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8"
+    },
+    "5922898d-8f97-4070-aa1a-abea26cce39f": {
+      "uuid": "5922898d-8f97-4070-aa1a-abea26cce39f",
+      "name": "Task 5.3: Signal Recording UI",
+      "lastUpdated": 1766478990316,
+      "state": "COMPLETE",
+      "parentTask": "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8"
+    },
+    "e150dd02-4aaa-4aa9-9a1e-79ffdf420855": {
+      "uuid": "e150dd02-4aaa-4aa9-9a1e-79ffdf420855",
+      "name": "Task 6: AI Capabilities Expansion",
+      "lastUpdated": 1766478713483,
+      "state": "NOT_STARTED",
+      "parentTask": "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8"
+    },
+    "f15da2f1-2661-4512-9986-f2c5cba24ced": {
+      "uuid": "f15da2f1-2661-4512-9986-f2c5cba24ced",
+      "name": "Task 6.1: Real-time Signal Tracking",
+      "lastUpdated": 1766478713486,
+      "state": "NOT_STARTED",
+      "parentTask": "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8"
+    },
+    "9724b9e2-8b51-478e-ab9d-9bd989efefc5": {
+      "uuid": "9724b9e2-8b51-478e-ab9d-9bd989efefc5",
+      "name": "Task 6.2: Automatic Protocol Detection",
+      "lastUpdated": 1766478713488,
+      "state": "NOT_STARTED",
+      "parentTask": "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8"
+    },
+    "8d5a9d41-a3d0-4f55-af83-a23a6afe78d1": {
+      "uuid": "8d5a9d41-a3d0-4f55-af83-a23a6afe78d1",
+      "name": "Task 6.3: Signal History Analytics",
+      "lastUpdated": 1766478713490,
+      "state": "NOT_STARTED",
+      "parentTask": "c9d08d26-d5dc-4893-b82e-321cf2f2a7e8"
+    },
+    "08efcf4b-cf6d-460a-bbec-2bda92e2a8fa": {
+      "uuid": "08efcf4b-cf6d-460a-bbec-2bda92e2a8fa",
+      "name": "Current Task List",
+      "lastUpdated": 1766539059574,
+      "state": "NOT_STARTED"
+    },
+    "434aaabc-55be-41f5-ad32-05ec072861bd": {
+      "uuid": "434aaabc-55be-41f5-ad32-05ec072861bd",
+      "name": "Current Task List",
+      "lastUpdated": 1766539472136,
+      "state": "NOT_STARTED"
+    },
+    "3f3b4045-a8bf-464d-914f-087aae44a6a7": {
+      "uuid": "3f3b4045-a8bf-464d-914f-087aae44a6a7",
+      "name": "Current Task List",
+      "lastUpdated": 1766539810081,
+      "state": "NOT_STARTED"
+    },
+    "6bfd29bc-e466-483a-8e16-1c418d44e0bf": {
+      "uuid": "6bfd29bc-e466-483a-8e16-1c418d44e0bf",
+      "name": "Current Task List",
+      "lastUpdated": 1766539951167,
+      "state": "NOT_STARTED"
+    },
+    "f7863bc6-e64f-440b-9ec2-b3af122458df": {
+      "uuid": "f7863bc6-e64f-440b-9ec2-b3af122458df",
+      "name": "Current Task List",
+      "lastUpdated": 1766540210208,
+      "state": "NOT_STARTED"
+    },
+    "0c71126a-f46b-4e60-b1ff-1939f935c7ab": {
+      "uuid": "0c71126a-f46b-4e60-b1ff-1939f935c7ab",
+      "name": "Current Task List",
+      "lastUpdated": 1766564294935,
+      "state": "NOT_STARTED"
+    },
+    "be14a2ba-6a9f-4b18-b819-1e2a1b5c3421": {
+      "uuid": "be14a2ba-6a9f-4b18-b819-1e2a1b5c3421",
+      "name": "Current Task List",
+      "lastUpdated": 1766624063608,
+      "state": "NOT_STARTED"
+    },
+    "83e79c6a-c54b-442f-8a1b-f0d6d267575d": {
+      "uuid": "83e79c6a-c54b-442f-8a1b-f0d6d267575d",
+      "name": "Current Task List",
+      "lastUpdated": 1766650175421,
+      "state": "NOT_STARTED"
+    },
+    "d99fe1d6-523d-4d52-88eb-2317ad7f861a": {
+      "uuid": "d99fe1d6-523d-4d52-88eb-2317ad7f861a",
+      "name": "Current Task List",
+      "lastUpdated": 1768269118069,
+      "state": "NOT_STARTED"
+    },
+    "cd27eefe-429d-4055-9dd5-20b2f13f7c38": {
+      "uuid": "cd27eefe-429d-4055-9dd5-20b2f13f7c38",
+      "name": "Current Task List",
+      "lastUpdated": 1768269479483,
+      "state": "NOT_STARTED"
+    },
+    "b60f54ef-df87-4b96-93ae-3ce9a53b9ec4": {
+      "uuid": "b60f54ef-df87-4b96-93ae-3ce9a53b9ec4",
+      "name": "Current Task List",
+      "lastUpdated": 1768271284674,
+      "state": "NOT_STARTED"
+    },
+    "a80850bf-081a-48de-ae9f-a2fad27fea6f": {
+      "uuid": "a80850bf-081a-48de-ae9f-a2fad27fea6f",
+      "name": "Phase 1: CFAR Adaptive Threshold System",
+      "lastUpdated": 1768271647210,
+      "state": "COMPLETE",
+      "parentTask": "b60f54ef-df87-4b96-93ae-3ce9a53b9ec4"
+    },
+    "77a0b640-59f4-4f65-a3ed-2308cd4758f9": {
+      "uuid": "77a0b640-59f4-4f65-a3ed-2308cd4758f9",
+      "name": "Phase 2: Smart Scan Architecture",
+      "lastUpdated": 1768271929328,
+      "state": "COMPLETE",
+      "parentTask": "b60f54ef-df87-4b96-93ae-3ce9a53b9ec4"
+    },
+    "4a5592b3-5a5f-477e-8daa-15c876774974": {
+      "uuid": "4a5592b3-5a5f-477e-8daa-15c876774974",
+      "name": "Phase 3: ML Offset Estimator (Optional)",
+      "lastUpdated": 1768271929330,
+      "state": "CANCELLED",
+      "parentTask": "b60f54ef-df87-4b96-93ae-3ce9a53b9ec4"
+    },
+    "5a7b9cea-b54e-4246-996f-f11560299baf": {
+      "uuid": "5a7b9cea-b54e-4246-996f-f11560299baf",
+      "name": "Phase 4: Benchmark Framework",
+      "lastUpdated": 1768272225867,
+      "state": "COMPLETE",
+      "parentTask": "b60f54ef-df87-4b96-93ae-3ce9a53b9ec4"
+    },
+    "3f121471-90da-4acc-a1e0-fedcb330ff7c": {
+      "uuid": "3f121471-90da-4acc-a1e0-fedcb330ff7c",
+      "name": "Phase 5: API Endpoints & Integration",
+      "lastUpdated": 1768272474690,
+      "state": "COMPLETE",
+      "parentTask": "b60f54ef-df87-4b96-93ae-3ce9a53b9ec4"
+    },
+    "cce56be6-4d10-4997-8360-79d2a23387d2": {
+      "uuid": "cce56be6-4d10-4997-8360-79d2a23387d2",
+      "name": "Phase 6: Documentation & Testing",
+      "lastUpdated": 1768272635534,
+      "state": "COMPLETE",
+      "parentTask": "b60f54ef-df87-4b96-93ae-3ce9a53b9ec4"
+    }
+  }
+}

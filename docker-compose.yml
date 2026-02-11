@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  augment-proxy:
+    image: ghcr.io/nullmastermind/augmentgateway-local-proxy:latest
+    pull_policy: always
+    ports:
+      - '${PROXY_PORT:-1688}:8080'
+    restart: unless-stopped

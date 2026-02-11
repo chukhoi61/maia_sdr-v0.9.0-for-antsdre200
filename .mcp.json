@@ -1,0 +1,1 @@
+{"mcpServers":{"filesystem":{"type":"stdio","command":"npx","args":["-y","@modelcontextprotocol/server-filesystem","/home/chukhoi/test/antsdr-fw-patch"],"env":{},"alwaysAllow":["read_text_file"]}}}

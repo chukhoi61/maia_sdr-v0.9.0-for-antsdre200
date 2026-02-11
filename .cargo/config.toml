@@ -1,0 +1,6 @@
+[target.armv7-unknown-linux-gnueabihf]
+linker = "arm-linux-gnueabihf-gcc"
+
+[build]
+# Uncomment to make ARM the default target
+# target = "armv7-unknown-linux-gnueabihf"

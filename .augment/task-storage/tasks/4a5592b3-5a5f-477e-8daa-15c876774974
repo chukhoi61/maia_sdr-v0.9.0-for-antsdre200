@@ -1,0 +1,9 @@
+{
+  "uuid": "4a5592b3-5a5f-477e-8daa-15c876774974",
+  "name": "Phase 3: ML Offset Estimator (Optional)",
+  "description": "Add ONNX-based frequency offset estimation for faster synchronization",
+  "state": "CANCELLED",
+  "subTasks": [],
+  "lastUpdated": 1768271929330,
+  "lastUpdatedBy": "AGENT"
+}

@@ -1,0 +1,9 @@
+{
+  "uuid": "47824a8d-290d-4527-8d9d-05aba72f57c0",
+  "name": "Update Frontend UI",
+  "description": "Add protocol analyzer display and signal tracking visualization",
+  "state": "NOT_STARTED",
+  "subTasks": [],
+  "lastUpdated": 1766478687432,
+  "lastUpdatedBy": "USER"
+}

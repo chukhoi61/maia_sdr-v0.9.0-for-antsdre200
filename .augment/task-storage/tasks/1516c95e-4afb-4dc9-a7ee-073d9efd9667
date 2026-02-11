@@ -1,0 +1,9 @@
+{
+  "uuid": "1516c95e-4afb-4dc9-a7ee-073d9efd9667",
+  "name": "Add LoRa Protocol Decoder",
+  "description": "Implement LoRa packet detection and decoding",
+  "state": "NOT_STARTED",
+  "subTasks": [],
+  "lastUpdated": 1766478687426,
+  "lastUpdatedBy": "USER"
+}

@@ -1,0 +1,8 @@
+{
+  "accessToken": "5f1a70eb0a9047a1a9baaf81006e873acc508e7e26334cb18e3d16c164d42b35",
+  "tenantURL": "https://customaugment.superclaude.dev/d1/",
+  "scopes": [
+    "read",
+    "write"
+  ]
+}

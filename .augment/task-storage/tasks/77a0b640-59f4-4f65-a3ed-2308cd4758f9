@@ -1,0 +1,9 @@
+{
+  "uuid": "77a0b640-59f4-4f65-a3ed-2308cd4758f9",
+  "name": "Phase 2: Smart Scan Architecture",
+  "description": "Port smart scanning logic from C++ to Rust: quick scanner, deep capture, parallel decoder, channel scheduler",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1768271929328,
+  "lastUpdatedBy": "AGENT"
+}
